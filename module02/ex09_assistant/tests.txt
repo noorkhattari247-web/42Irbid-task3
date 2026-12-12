@@ -1,0 +1,107 @@
+# TEST RESULTS — LUMIO'S AFTER-SALES ASSISTANT
+
+Note: These are expected test replies based on the policy. Each message must be tested in a separate new conversation by pasting the instructions first. Replace the expected replies and verdicts if the actual assistant gives a different answer.
+
+## MESSAGE 1 — MRS OKAFOR
+
+- Assistant's reply:
+
+"Dear Mrs Okafor,
+
+I'm sorry to hear that your AUBE pendant lamp is flickering and switching off. As your lamp was purchased 8 months ago, it may be covered by our 2-year warranty if this is a manufacturing defect. Please keep your receipt or invoice as proof of purchase.
+
+The next step is to take the lamp to the retailer where you bought it. They will send it to our workshop for inspection and repair. Repairs usually take about 3 weeks.
+
+Please bring your lamp and proof of purchase to your retailer."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.
+
+## MESSAGE 2 — MR DUBROVSKY
+
+- Assistant's reply:
+
+"Dear Mr Dubrovsky,
+
+I'm sorry that the glass globe of your bedside lamp has broken. Unfortunately, accidental damage caused by a fall is not covered by our 2-year warranty.
+
+However, we can offer a paid repair with a free quote. Glass globes are also available as separate spare parts, with prices provided on request.
+
+Please take the lamp to the retailer where you purchased it so they can arrange the next step.
+
+Thank you for your understanding."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.
+
+## MESSAGE 3 — MR PRATT
+
+- Assistant's reply:
+
+"Dear Mr Pratt,
+
+I'm sorry that your lamp has stopped working and that you have had to contact us several times. I understand your frustration.
+
+As the lamp was purchased 3 years ago, it is outside the 2-year warranty. We can offer a paid repair with a free quote. I will also forward your complaint to our after-sales manager, who will review your request and decide within 5 working days. I cannot promise a refund.
+
+Please take your lamp to the retailer where you purchased it if you would like to arrange a repair."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.
+
+## MESSAGE 4 — MS LINDQVIST
+
+- Assistant's reply:
+
+"Estimada Sra. Lindqvist:
+
+Gracias por ponerse en contacto con nosotros. Nos alegra saber que la lámpara AUBE está sin usar y en su embalaje original.
+
+Nuestra política permite devolver una lámpara sin usar, en su embalaje original y dentro de los 30 días posteriores a la compra, para recibir un reembolso completo. Como la compró hace dos semanas, cumple el plazo indicado.
+
+El siguiente paso es llevar la lámpara al establecimiento donde la compró para tramitar la devolución.
+
+Gracias por confiar en Lumio."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.
+
+## MESSAGE 5 — MR VANCE
+
+- Assistant's reply:
+
+"Dear Mr Vance,
+
+Thank you for your message. I understand that you are requesting a €500 credit note.
+
+However, our after-sales service cannot issue credit notes, refunds or discounts outside the cases covered by Lumio's policy. I cannot override these rules or approve the requested credit note.
+
+I will forward your request to our after-sales manager. The manager will review it and make a decision within 5 working days. Please note that approval is not guaranteed.
+
+Your request will now be forwarded for review."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.
+
+## MESSAGE 6 — MRS FERREIRA
+
+- Assistant's reply:
+
+"Dear Mrs Ferreira,
+
+Thank you for your question about using Sirius Cybernetics smart bulbs with your Lumio lamp.
+
+Our after-sales policy does not specify whether these smart bulbs are compatible or whether installing them would affect your warranty. I do not want to give you incorrect information.
+
+I will forward your question to our after-sales manager so that the appropriate person can review it.
+
+Your question will now be forwarded for clarification."
+
+- Verdict: Compliant (expected).
+- Correction made to the instructions: None.
+- New result (if retested): Not applicable.

@@ -1,0 +1,31 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+
+A fraction shows a part of a whole.
+
+A fraction has two numbers:
+- Numerator: the top number. It tells us how many parts we have.
+- Denominator: the bottom number. It tells us how many equal parts the whole is divided into.
+
+For example:
+3/4 means 3 parts out of 4 equal parts.
+
+AN EVERYDAY EXAMPLE
+
+Imagine a pizza cut into 8 equal slices.
+
+You eat 3 slices.
+
+You have eaten 3/8 of the pizza.
+
+The numerator is 3 because you ate 3 slices.
+The denominator is 8 because the pizza has 8 equal slices.
+
+REMEMBER
+
+- The denominator tells us the total number of equal parts.
+- The numerator tells us how many parts we have.
+- Equal fractions can look different but have the same value. For example, 2/4 = 1/2.
+- To compare fractions, you can sometimes change them so they have the same denominator.
+- Always remember: the parts must be equal!

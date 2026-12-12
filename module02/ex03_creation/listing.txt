@@ -1,0 +1,11 @@
+ITEM 1: Excellent TV – Great Value
+- Description: A 3-year-old television in good working condition. Selling it because it is no longer needed.
+- Price: 120 JOD
+
+ITEM 2: Bedroom Set in Good Condition
+- Description: A used bedroom set in good condition. Clean and ready for a new home.
+- Price: 250 JOD
+
+ITEM 3: Brand New Dining Table
+- Description: A brand-new dining table. It is spacious but too large for my current needs.
+- Price: 180 JOD

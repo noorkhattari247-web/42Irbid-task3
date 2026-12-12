@@ -1,0 +1,35 @@
+CLEANING DONE
+- Duplicates removed: 7 confirmed duplicate records were removed. Removed IDs: [1039, 1062, 1063, 1064, 1065, 1066, 1067].
+- Duplicate pairs checked using matching client name, planet, contact and/or matching revenue and order date:
+  1062/1040 Lights Celestial; 1068/1039 Workshop Vega; 1056/1064 Boutique Stellar;
+  1045/1065 Lights Arcturus; 1016/1066 Gallery Sirius; 1028/1063 Bazaar Comet;
+  1067/1008 Lights Orion.
+- For each pair, the more complete record was retained (including the available contact or date where applicable).
+- Client names: removed leading/trailing spaces and standardised inconsistent capitalisation.
+- Planet names: standardised spelling and variants (UMB -> Ursa Minor Beta; Betelgeuse 5 -> Betelgeuse V; Santraginus 5 -> Santraginus V; Han-Wavel -> Han Wavel; accented/garbled Magrathea and Vogsphere variants were corrected).
+- Dates: converted recognisable dates to YYYY-MM-DD. Dates shown as ######## were left blank because the original date cannot be recovered.
+- Revenue: removed EUR/€ symbols and spaces, converted decimal commas to decimal points, and stored amounts as numbers. Blank revenue values remain blank, not zero.
+- Status: standardised values to active or inactive (ACTIVE/Active/yes/actif -> active; INACTIVE/inactif/no -> inactive).
+- Contact: trimmed extra spaces. Missing contact details remain blank.
+- Date assumption: dotted dates use DD.MM.YY, with 17 = 7417 and 18 = 7418.
+
+ACTIVE CLIENTS TO FOLLOW UP
+These clients are marked active and have a known last order before the start of 7418:
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1054 | Boutique of the North | Han Wavel |
+
+- 24 active clients have an unavailable last-order date (######## or blank). They cannot safely be classified as having no order since the start of 7418; verify their original records.
+- 8 records have missing revenue. Missing values were not converted to zero.
+
+RECOMMENDATIONS FOR MAREK
+1. Prioritise the highest-revenue clients for personal contact and retention. The top five are shown in the top-5 chart; assign an account owner and maintain regular contact with these clients.
+2. Focus sales activity on Santraginus V, the highest-revenue planet in the cleaned dataset, with recorded revenue of EUR 246,952.27. Investigate opportunities to expand relationships with clients on this planet.
+3. Follow up with the active clients listed above who have not ordered since before 7418. Also verify the 24 active records with unavailable dates and the 8 missing revenue values before making final sales decisions.
+
+
+

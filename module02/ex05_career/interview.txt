@@ -1,0 +1,39 @@
+QUESTION 1
+
+Recruiter: Can you tell me about your experience in logistics and warehouse management?
+
+Candidate: I have worked as a Warehouse Manager at Kuiper Stellar Transport for 5 years. I manage a 3,000 m² warehouse and supervise a team of 8 people. Before that, I worked as a Logistics Operative for 4 years, where I handled order picking, quality control and customer returns.
+
+QUESTION 2
+
+Recruiter: How do you manage stock and prevent inventory errors?
+
+Candidate: I use GalactiStock stock management software. In my current position, I introduced new stock-tracking software that reduced inventory errors by 30%. I also use spreadsheets, including formulas and pivot tables, to work with stock information.
+
+QUESTION 3
+
+Recruiter: Do you have experience coordinating deliveries and working with carriers?
+
+Candidate: Yes. I organise schedules and deliveries to 4 planets. I also negotiate with 3 partner carriers and work to keep deliveries organised and efficient.
+
+QUESTION 4
+
+Recruiter: How do you manage and motivate a team?
+
+Candidate: I currently supervise a team of 8 people. I organise schedules and make sure tasks are clear. In my previous role as a Logistics Operative, I also trained new employees. I believe communication and good organisation are important when managing a team.
+
+QUESTION 5
+
+Recruiter: Our suppliers include Vogons. How would you communicate with them, and what improvements could you suggest to our logistics process?
+
+Candidate: I have basic knowledge of the Vogon language, so I can use what I know to help with simple communication. I would also make sure important information is clear and confirm details with suppliers. To improve logistics, I would monitor stock information, review delivery schedules and use performance indicators to identify delays and errors.
+
+RECRUITER'S FEEDBACK
+
+- Strengths:
+  1. Strong relevant experience: 5 years as a Warehouse Manager, supervising a team of 8 and managing a large warehouse.
+  2. Good practical results and technical skills, including reducing inventory errors by 30%, using GalactiStock and working with spreadsheets.
+
+- Areas for improvement:
+  1. Prepare more specific examples of how you handled difficult situations, solved delivery problems or resolved disagreements with carriers.
+  2. Develop Vogon language skills and prepare more detailed ideas for reducing lead times and improving logistics performance.

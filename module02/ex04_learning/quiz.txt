@@ -1,0 +1,32 @@
+FRACTIONS QUIZ
+
+QUESTION 1
+A pizza is divided into 8 equal slices. You eat 3 slices. What fraction did you eat?
+Answer: 3/8
+Check: ✅ Correct
+
+QUESTION 2
+Which fraction is equal to 1/2: 2/4 or 3/4?
+Answer: 2/4
+Check: ✅ Correct
+
+QUESTION 3
+Which is bigger: 2/3 or 3/5?
+Answer: 2/3
+Check: ✅ Correct
+Explanation: 2/3 = 10/15 and 3/5 = 9/15. Since 10/15 is bigger than 9/15, 2/3 is bigger.
+
+QUESTION 4
+You have 12 marbles. You give 1/4 of them to a friend. How many marbles do you give?
+Answer: 3 marbles
+Check: ✅ Correct
+Explanation: 12 divided by 4 equals 3.
+
+QUESTION 5
+Complete the calculation: 1/2 + 1/4 = ?
+Answer: 3/4
+Check: ✅ Correct
+Explanation: 1/2 is equal to 2/4. Then 2/4 + 1/4 = 3/4.
+
+FINAL CHECK
+I checked all five answers. All answers are correct.

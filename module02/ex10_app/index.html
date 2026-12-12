@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Countdown and Task Tracker</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5fa;
+            color: #243247;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .time-box {
+            background: #e8eefb;
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 85px;
+        }
+
+        .number {
+            display: block;
+            font-size: 28px;
+            font-weight: bold;
+            color: #3156a3;
+        }
+
+        .unit {
+            font-size: 13px;
+        }
+
+        .date {
+            text-align: center;
+            color: #58677d;
+            margin-top: 18px;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 8px;
+        }
+
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 12px;
+            border: 1px solid #ccd3df;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 16px;
+            border: none;
+            border-radius: 6px;
+            background: #3156a3;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #243f7b;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e9f0;
+        }
+
+        li span {
+            flex: 1;
+            overflow-wrap: anywhere;
+        }
+
+        li.completed span {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        .delete {
+            background: #c74646;
+            padding: 8px 12px;
+        }
+
+        .progress-track {
+            background: #e1e5ed;
+            height: 18px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+
+        .progress-fill {
+            background: #35a477;
+            height: 100%;
+            width: 0%;
+            transition: width 0.3s;
+        }
+
+        .progress-text {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 450px) {
+            .input-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>My Moving Planner</h1>
+        <p style="text-align:center;">Get ready for your new beginning!</p>
+
+        <section class="card">
+            <h2>Moving Countdown</h2>
+            <div class="countdown">
+                <div class="time-box">
+                    <span class="number" id="days">0</span>
+                    <span class="unit">Days</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="hours">0</span>
+                    <span class="unit">Hours</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="minutes">0</span>
+                    <span class="unit">Minutes</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="seconds">0</span>
+                    <span class="unit">Seconds</span>
+                </div>
+            </div>
+            <p class="date">Moving date: January 16, 2027 at 8:00 AM</p>
+            <p id="countdown-message" class="date"></p>
+        </section>
+
+        <section class="card">
+            <h2>My Task List</h2>
+            <div class="input-row">
+                <input id="task-input" type="text"
+                       placeholder="Enter a task...">
+                <button id="add-button">Add Task</button>
+            </div>
+            <ul id="task-list"></ul>
+        </section>
+
+        <section class="card">
+            <h2>Moving Progress</h2>
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p class="progress-text" id="progress-text">
+                0% completed (0 of 0 tasks)
+            </p>
+        </section>
+    </main>
+
+    <script>
+        const movingDate = new Date(2027, 0, 16, 8, 0, 0);
+
+        function updateCountdown() {
+            const now = new Date();
+            const difference = movingDate - now;
+
+            if (difference <= 0) {
+                document.getElementById("days").textContent = "0";
+                document.getElementById("hours").textContent = "0";
+                document.getElementById("minutes").textContent = "0";
+                document.getElementById("seconds").textContent = "0";
+                document.getElementById("countdown-message").textContent =
+                    "Moving day has arrived!";
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+                (difference / (1000 * 60 * 60)) % 24
+            );
+            const minutes = Math.floor(
+                (difference / (1000 * 60)) % 60
+            );
+            const seconds = Math.floor((difference / 1000) % 60);
+
+            document.getElementById("days").textContent = days;
+            document.getElementById("hours").textContent = hours;
+            document.getElementById("minutes").textContent = minutes;
+            document.getElementById("seconds").textContent = seconds;
+        }
+
+        let tasks = [];
+
+        try {
+            tasks = JSON.parse(localStorage.getItem("movingTasks")) || [];
+        } catch (error) {
+            tasks = [];
+        }
+
+        function saveTasks() {
+            localStorage.setItem("movingTasks", JSON.stringify(tasks));
+        }
+
+        function updateProgress() {
+            const total = tasks.length;
+            const completed = tasks.filter(task => task.done).length;
+            const percentage = total === 0
+                ? 0
+                : Math.round((completed / total) * 100);
+
+            document.getElementById("progress-fill").style.width =
+                percentage + "%";
+
+            document.getElementById("progress-text").textContent =
+                percentage + "% completed (" + completed +
+                " of " + total + " tasks)";
+        }
+
+        function renderTasks() {
+            const list = document.getElementById("task-list");
+            list.innerHTML = "";
+
+            tasks.forEach((task, index) => {
+                const item = document.createElement("li");
+                if (task.done) {
+                    item.classList.add("completed");
+                }
+
+                const checkbox = document.createElement("input");
+                checkbox.type = "checkbox";
+                checkbox.checked = task.done;
+                checkbox.addEventListener("change", () => {
+                    tasks[index].done = checkbox.checked;
+                    saveTasks();
+                    renderTasks();
+                });
+
+                const text = document.createElement("span");
+                text.textContent = task.text;
+
+                const deleteButton = document.createElement("button");
+                deleteButton.textContent = "Delete";
+                deleteButton.className = "delete";
+                deleteButton.addEventListener("click", () => {
+                    tasks.splice(index, 1);
+                    saveTasks();
+                    renderTasks();
+                });
+
+                item.appendChild(checkbox);
+                item.appendChild(text);
+                item.appendChild(deleteButton);
+                list.appendChild(item);
+            });
+
+            updateProgress();
+        }
+
+        function addTask() {
+            const input = document.getElementById("task-input");
+            const taskText = input.value.trim();
+
+            if (taskText === "") {
+                alert("Please enter a task.");
+                return;
+            }
+
+            tasks.push({ text: taskText, done: false });
+            input.value = "";
+            saveTasks();
+            renderTasks();
+            input.focus();
+        }
+
+        document.getElementById("add-button")
+            .addEventListener("click", addTask);
+
+        document.getElementById("task-input")
+            .addEventListener("keydown", event => {
+                if (event.key === "Enter") {
+                    addTask();
+                }
+            });
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        renderTasks();
+    </script>
+</body>
+</html>
