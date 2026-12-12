@@ -1,55 +1,83 @@
-BUDGET ANALYSIS – THREE MONTHS
+# Budget Analysis
 
-1. INCOME AND TOTAL EXPENSES
-Income was €6,000 in each month:
-- Kuiper Stellar Transport salary: €2,600
-- Lumio salary: €3,400
+## 1. Monthly Income
 
-Total expenses:
+The total monthly income is €6,000:
+
+- Kuiper Stellar Transport: €2,600
+- Lumio: €3,400
+
+## 2. Spending by Category and Month
+
+| Category | 3 months ago (€) | 2 months ago (€) | Last month (€) |
+|---|---:|---:|---:|
+| Housing | 2,285.40 | 2,292.10 | 2,278.60 |
+| Food | 756.95 | 847.60 | 760.60 |
+| Transport | 218.40 | 262.80 | 218.40 |
+| Leisure | 46.00 | 342.90 | 0.00 |
+| Subscriptions & fitness | 80.97 | 80.97 | 113.96 |
+| Communications | 85.00 | 85.00 | 85.00 |
+| Education | 0.00 | 0.00 | 87.60 |
+| Moving | 0.00 | 0.00 | 54.90 |
+| Health | 23.80 | 0.00 | 15.40 |
+| **Total** | **3,496.52** | **3,911.37** | **3,614.46** |
+
+Total spending over the three months: **€11,022.35**.
+
+Average monthly spending: €11,022.35 ÷ 3 = **€3,674.12**.
+
+Average monthly balance before moving: €6,000 − €3,674.12 = **€2,325.88**.
+
+## 3. Anomalies Found in the Statements
+
+1. **Possible duplicate StreamGalaxy payments:** Two payments of €12.99 appear on day 12, three months ago.
+2. **Possible duplicate StreamGalaxy payments:** Two payments of €12.99 appear again on day 12, two months ago.
+3. **Possible duplicate supermarket payment:** Hyperion Supermarket appears twice on day 14, two months ago, with both payments for €132.40.
+4. **Possible duplicate home insurance coverage:** Vogon Insurance Home charges €42.00 and Towel Insurance Home Contents charges €38.00. Both appear during each of the three months. The customer should check whether both policies are necessary.
+5. **StreamGalaxy price difference:** Last month, two payments appeared on day 12: €15.99 and €12.99. This could indicate a price change and a possible duplicate payment. The provider should be contacted to confirm.
+6. **New subscription:** Galactic Prime Monthly Subscription, €29.99, first appears last month on day 14.
+
+These transactions should be checked with the relevant providers before assuming that any payment is refundable.
+
+## 4. Savings Recommendations
+
+1. **Lower rent:** The new rent in Magrathea is €1,650 instead of €2,050. Saving: €400 per month, or **€4,800 per year**.
+2. **Cancel Galactic Prime if it is not needed:** €29.99 per month, or **€359.88 per year**.
+3. **Reduce restaurant and leisure spending:** A target reduction of €50 per month would save **€600 per year**.
+4. **Check the possible duplicate StreamGalaxy charge:** If the €12.99 payment is confirmed to be an unnecessary duplicate every month, the potential saving is **€155.88 per year**. This is not included in the confirmed savings until checked.
+
+## 5. New Budget in Magrathea
+
+The new budget uses the €1,650 rent and removes recurring expenses linked to Light City:
+
+- Light City Residence Parking: €60 per month.
+- Light City Transport Pass: €96 per month.
+- Zaphod Fitness Club Light City: €45 per month.
+
+The three recurring Light City expenses total €201 per month.
+
+The new rent saves another €400 per month.
+
+Total confirmed monthly savings from moving: €400 + €201 = **€601**.
+
+Projected monthly spending after moving:
+
+€3,674.12 − €400 − €60 − €96 − €45 = **€3,073.12**.
+
+Projected monthly balance:
+
+€6,000 − €3,073.12 = **€2,926.88**.
+
+The Light City School Canteen charge of €110 appeared only once, last month. It is identified as a Light City-related expense, but it is not included in the recurring monthly savings calculation because the statements do not show that it is charged every month.
+
+## 6. Checking the Figures
+
+I checked the monthly totals by adding the category amounts in each column.
+
 - 3 months ago: €3,496.52
 - 2 months ago: €3,911.37
 - Last month: €3,614.46
 
-Average monthly expenses: €3,674.12
-Average monthly balance after expenses: €2,325.88
+Adding the three monthly totals gives €11,022.35, which matches the total spending calculated from the original transaction statements.
 
-2. EXPENSES BY CATEGORY (EUR)
-Category                         3 months ago   2 months ago   Last month
-Housing (rent, parking, power, home insurance)  2,285.40       2,292.10      2,278.60
-Food (supermarket, market, restaurants, canteen) 756.95         847.60        760.60
-Transport (spacecar insurance, passes, fuel)      218.40         262.80        218.40
-Leisure (cinema, holiday club, water park, bookshop) 46.00        342.90          0.00
-Subscriptions & fitness                           80.97          80.97        113.96
-Communications                                    85.00          85.00         85.00
-Education                                          0.00           0.00         87.60
-Moving                                            0.00           0.00         54.90
-Health                                           23.80           0.00         15.40
-
-Note: Categories are grouped by merchant description. Some purchases may need reclassification depending on their purpose.
-
-3. POSSIBLE ERRORS OR UNUSUAL TRANSACTIONS TO CHECK
-- 3 months ago, day 12: STREAMGALAXY appears twice for €12.99 each. Possible duplicate: check whether there are two separate accounts/subscriptions.
-- 2 months ago, day 12: STREAMGALAXY appears twice again for €12.99 each. Possible duplicate: verify with the provider.
-- 2 months ago, day 14: HYPERION SUPERMARKET appears twice for exactly €132.40 on the same day. This is a strong possible duplicate card charge; check receipts and bank records.
-- Last month, day 12: STREAMGALAXY charged €15.99 and €12.99 on the same day. Check whether the €15.99 is a price change or a duplicate/second subscription.
-- Last month, day 14: GALACTIC PRIME MONTHLY SUBSCRIPTION (€29.99) appears as a new recurring subscription. Confirm it was authorised and is needed.
-These are alerts to investigate, not proof of fraud or errors.
-
-4. SAVING METHODS
-- Moving to the new home with rent of €1,650 instead of €2,050 saves €400/month, or €4,800/year.
-- Cancel Galactic Prime if it is not needed: €29.99/month, or €359.88/year.
-- Reduce restaurant and discretionary leisure spending by a target of €50/month: €600/year.
-- If the repeated StreamGalaxy charge is confirmed to be an accidental duplicate and one charge can be cancelled, potential saving: €12.99/month, or €155.88/year. This is conditional and should not be counted until verified.
-
-5. PROJECTED MONTHLY BUDGET AFTER MOVING
-Average spending over the three months was €3,674.12/month.
-Replacing the current rent (€2,050) with the new rent (€1,650) reduces the budget by €400/month.
-
-Projected average monthly expenses after the move: €3,274.12
-Monthly income: €6,000
-Projected monthly balance: €2,725.88
-
-If the additional optional savings are achieved (Galactic Prime €29.99 and €50 less discretionary spending), projected expenses become about €3,194.13/month and the balance becomes about €2,805.87/month.
-Do not include the possible StreamGalaxy duplicate in this projection until it is confirmed.
-
-All figures are calculated from the supplied three-month transaction list. The three-month labels do not include calendar dates, so dates above are identified by month label and day number.
+The calculations are based on the supplied CSV statements. Possible duplicate payments are flagged for verification and are not automatically removed from the spending totals.
